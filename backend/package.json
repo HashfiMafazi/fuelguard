@@ -1,0 +1,35 @@
+{
+  "name": "fuelguard-backend",
+  "version": "1.0.0",
+  "description": "Secure IoT telemetry + payments API for smart fuel stations (Express, PostgreSQL, Redis, TypeScript)",
+  "type": "commonjs",
+  "main": "server.ts",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "start": "tsx server.ts"
+  },
+  "keywords": [
+    "iot",
+    "express",
+    "postgresql",
+    "redis",
+    "typescript"
+  ],
+  "author": "HashfiMafazi",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.22.0",
+    "redis": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.0",
+    "@types/pg": "^8.20.0",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3"
+  }
+}
